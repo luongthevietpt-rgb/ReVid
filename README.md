@@ -6,6 +6,8 @@ Dịch phim · Bình luận phim · Tóm tắt phim bằng AI, lồng tiếng Vi
 
 👉 **[Tải bản mới nhất (ReVid_Setup.exe)](https://github.com/luongthevietpt-rgb/ReVid/releases/latest)**
 
+📘 **[Tải file hướng dẫn cài đặt & sử dụng (Excel)](https://github.com/luongthevietpt-rgb/ReVid/releases/latest/download/HUONG_DAN_ReVid.xlsx)**
+
 Chạy file Setup → cài đặt → mở ReVid → **Copy mã máy** → mua key tại bot Telegram
 [@mmoappstore_bot](https://t.me/mmoappstore_bot) → dán key → **Kích hoạt**.
 
